@@ -1,0 +1,66 @@
+[
+  {
+    "source": "1015 meet结果/FourModels_Integrated_Study_20261024/src/models.py",
+    "sha256": "b3bead5dff7234e071f854917cd228bebb0ee0fced85da6f85f3996ede90db60"
+  },
+  {
+    "source": "1015 meet结果/FourModels_Integrated_Study_20261024/src/study_learning.py",
+    "sha256": "bd00170137d87baaeb7b81b86dded9118f47a4d2426084c0a9d1d13be26b360f"
+  },
+  {
+    "source": "1015 meet结果/FourModels_Integrated_Study_20261024/src/native_invariants.py",
+    "sha256": "94eaf2fc80a14bc1080ccbf70a6e0ebdb539a96b7238bcb1332870639a4599ee"
+  },
+  {
+    "source": "1015 meet结果/FourModels_Integrated_Study_20261024/src/_fftw_kernel.c",
+    "sha256": "70c62ae47f35abaf49047250c6bf76a0721bece175001d191d3b1d4eaa073214"
+  },
+  {
+    "source": "1015 meet结果/FourModels_Integrated_Study_20261024/src/shock_kernel.c",
+    "sha256": "73793b46329f7dce6c020896a37580f5e3900048717dc6fd6794cf1d1e252085"
+  },
+  {
+    "source": "1015 meet结果/FourModels_Integrated_Study_20261024/src/etd_shock_kernel.c",
+    "sha256": "504bfc072fa12f475a646c3d2e26924ef779f376f9cb0fcc6baee11360a9ca71"
+  },
+  {
+    "source": "1015 meet结果/FourModels_Integrated_Study_20261024/src/zero_solvers.py",
+    "sha256": "1bfc93bf8faa1bdc196f89c22a35f634d67fa7a3ff8d2c4b0e078f9992aa0529"
+  },
+  {
+    "source": "1015 meet结果/FourModels_Integrated_Study_20261024/src/solver.py",
+    "sha256": "06994ab51b3bb9f0696ba448bc733dabdd44e5faea6ee88806b5e656d27a7d75"
+  },
+  {
+    "source": "1015 meet结果/FourModels_Integrated_Study_20261024/src/learning.py",
+    "sha256": "3423959e6cd53502335387a1f23205bd8048078db0a497c92b94cc3f9a6e1040"
+  },
+  {
+    "source": "1015 meet结果/FourModels_Integrated_Study_20261024/src/study_analysis.py",
+    "sha256": "142ae6fb819c0608248160e4d389baa27e44cd8cabf555c58b52cb59ebaf2e07"
+  },
+  {
+    "source": "1015 meet结果/FourModels_Integrated_Study_20261024/src/invariants.py",
+    "sha256": "96d7fd19b1a4b0f6f027f0eb64bef600681e003cbfb3208fed80d0be4b89de88"
+  },
+  {
+    "source": "1015 meet结果/FourModels_Integrated_Study_20261024/src/_fftw.py",
+    "sha256": "713fcef2dfed9f4733b5f6a9012ed9ae092ef2fdcf03905a5eef0df50e8e24b0"
+  },
+  {
+    "source": "1015 meet结果/FourModels_Integrated_Study_20261024/src/shock_native.py",
+    "sha256": "f0bb00c27329b021d37abdc2cae20fa3053ebfdae823a5edc691351d5dcd1222"
+  },
+  {
+    "source": "1015 meet结果/FourModels_Integrated_Study_20261024/src/etd_shock.py",
+    "sha256": "74e4b5660b3b49cf34e0b3e27900f8a821a6e07ffd9aa0f28efc9cc9b71e7815"
+  },
+  {
+    "source": "1015 meet结果/FourModels_Integrated_Study_20261024/run_experiments.py",
+    "sha256": "23294fdd70ed6c1edd3d08b98bb48598fda0ef122a7595b6e1ddcc91bf4371b0"
+  },
+  {
+    "source": "1015 meet结果/FourModels_Integrated_Study_20261024/pilot_references.py",
+    "sha256": "2d49c406a312b30d6e09323c0aff28a62d89290725401275c6994f091c4ee7af"
+  }
+]

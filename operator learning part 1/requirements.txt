@@ -1,0 +1,6 @@
+# Historical numerical environment: CPython 3.12.11. Use a separate venv.
+numpy==2.3.5
+scipy==1.17.0
+pandas==2.2.3
+matplotlib==3.10.8
+pyfftw==0.14.0

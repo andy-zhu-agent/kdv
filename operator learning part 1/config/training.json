@@ -1,0 +1,32 @@
+{
+  "L": 40.0,
+  "T": 2.0,
+  "trajectories": 16,
+  "observation_N": 128,
+  "truth_N": {
+    "kdv": 128,
+    "bo": 512,
+    "ilw": 512,
+    "whitham": 512
+  },
+  "dt": {
+    "kdv": 0.002,
+    "bo": 0.001,
+    "ilw": 0.001,
+    "whitham": 0.001
+  },
+  "save_dt": 0.01,
+  "coefficient_scale": {
+    "kdv": 0.35,
+    "bo": 0.05,
+    "ilw": 0.05,
+    "whitham": 0.01
+  },
+  "seed": 20260828,
+  "noise_percent": [
+    0,
+    10,
+    20,
+    40
+  ]
+}

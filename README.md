@@ -1,13 +1,14 @@
 # KdV water waves — experimental profiles and periodic traveling waves
 
-本仓库包含两组独立的水波数值复现。要比较给定初始波形在不同传播距离处的变化，请从 `1974/` 开始。要比较 Euler、KdV 和 Whitham 模型的周期行波波形与波速，请从 `jcam/` 开始。
+本仓库包含两组水波文献复现，以及一组四模型算子学习实验。要比较给定初始波形在不同传播距离处的变化，请从 `1974/` 开始。要比较 Euler、KdV 和 Whitham 模型的周期行波波形与波速，请从 `jcam/` 开始。四模型算子学习论文的核心数值代码在 `operator learning part 1/`。
 
 | Study and guide | What the code computes | Default output |
 |---|---|---|
 | [1974 · Hammack–Segur experiments](1974/README.md) | Wave profiles at three stations in Lee (1980), Figure 6, using central, upper and lower reconstructions of each initial profile. | `1974/outputs/` |
 | [JCAM · Borluk, Kalisch & Nicholls (2016)](jcam/README.md) | Nine periodic traveling-wave cases and their speed–height branches for the Euler, KdV and Whitham models. | `jcam/outputs/` |
+| [Operator learning · Part 1](operator%20learning%20part%201/README.md) | KdV, BO, ILW and Whitham multiplier learning, long-time propagation, integral diagnostics, refinement and ablations for `main-5_integrated_SISC_v2.pdf`. | `operator learning part 1/outputs/` |
 
-Both implementations were reconstructed from the publications. Their reproducibility status is **PARTIALLY_REPRODUCED** because some historical inputs and numerical settings remain uncertain. Each study guide documents the assumptions and validation checks.
+The `1974` and `jcam` implementations were reconstructed from the publications. Their reproducibility status is **PARTIALLY_REPRODUCED** because some historical inputs and numerical settings remain uncertain. Each study guide documents the assumptions and validation checks. The operator-learning folder packages the existing study's own core code and configurations; use its separate README and Python 3.12 environment. The setup and commands below apply to `1974` and `jcam`.
 
 ## Setup
 
