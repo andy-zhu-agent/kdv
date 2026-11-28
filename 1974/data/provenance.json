@@ -1,0 +1,13 @@
+{
+  "experiment": "Hammack and Segur (1974), as reproduced in Lee (1980) Figure 6",
+  "source_report": "Distant and Local Tsunamis in Coastal Regions, PB81-211047 / NSF/RA-800511",
+  "source_url": "https://nehrpsearch.nist.gov/static/files/NSF/PB81211047.pdf",
+  "source_sha256": "3ebcedbeb0c0d6b7be0baa0a41309857cda8084679e65bd6c360ae18bf75c26f",
+  "pdf_page_one_based": 56,
+  "printed_page": 50,
+  "data_class": "figure digitization, not original instrument arrays or author code",
+  "left": "signed measured input including negative tail; declared q>52 continuation to zero at q=72",
+  "right": "independently digitized author input, positive-pulse truncation retained; viscous and inviscid",
+  "uq": "conditional pointwise reading-model percentiles, not statistical experimental CIs or downstream solution bounds",
+  "same_historical_settings": false
+}

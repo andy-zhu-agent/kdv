@@ -1,0 +1,45 @@
+{
+  "status": "SIGNED_LEFT_INITIAL_REBUILT_RIGHT_FROZEN",
+  "source_sha256": "7265d1e39a222218b892c947f2c4086068b800f4e4dc8a6df92225371f38e084",
+  "trace_columns": 554,
+  "retained_signed_knots": 552,
+  "negative_knots": 166,
+  "measured_q_range": [
+    -1.0406998077098555,
+    49.910926989562405
+  ],
+  "central_knot_max_error": 0.0,
+  "frame_occluded_columns": [
+    552,
+    553
+  ],
+  "frame_policy": "Last two columns are mostly vertical frame ink, not resolvable waveform. Preserve originals; hold last readable height through hidden edge.",
+  "measured_wave_policy": "Keep all readable positive and negative samples; no amplitude clipping or tail removal.",
+  "exterior_policy": "Before readable onset, PCHIP connects to zero outside data. After last readable sample, hold its height to q=52, then cubic smoothstep to zero at q=72. Exterior is assumed, not measured.",
+  "exterior_sensitivity": "Same initial arrays through q=52; change continuation zero endpoint to q=62 or q=92, propagated independently.",
+  "uq": "6000 draws, seed 19801126; signed heights; shared uniform ink-location shift and Gaussian axis/zero-line/scale perturbations, matching previous conditional reading model. Pointwise 2.5/97.5 percentiles widened to include nominal; not a simultaneous band, experimental CI, or propagated solution CI.",
+  "grid_points": 12553,
+  "scenarios": [
+    {
+      "scenario": "central",
+      "minimum": -0.003561962775862406,
+      "maximum": 0.045961331760390904,
+      "signed_area": 1.135957858984645,
+      "negative_area": -0.05230669300066547
+    },
+    {
+      "scenario": "upper",
+      "minimum": -0.003091930813388899,
+      "maximum": 0.04645144464448094,
+      "signed_area": 1.1877465483283784,
+      "negative_area": -0.03789621510776637
+    },
+    {
+      "scenario": "lower",
+      "minimum": -0.00403634348185733,
+      "maximum": 0.04547351794317365,
+      "signed_area": 1.084907312090323,
+      "negative_area": -0.07030506967375696
+    }
+  ]
+}

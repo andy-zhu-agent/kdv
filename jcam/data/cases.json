@@ -1,0 +1,13 @@
+{
+  "paper": "Borluk, Kalisch and Nicholls (2016), JCAM 296, 293-302",
+  "doi": "10.1016/j.cam.2015.09.018",
+  "reduced_N": 512,
+  "families": [
+    {"id":"k2","figure":1,"k":2.0,"heights":[0.131,0.266,0.4],"order":384,"nx":1024,"p":32,"amplitude_scale":0.2,"amplitude_gauge":"half_height","branch":true},
+    {"id":"k1_small","figure":2,"k":1.0,"heights":[0.204,0.412],"order":256,"nx":768,"p":32,"amplitude_scale":1.0,"amplitude_gauge":"half_height","branch":false},
+    {"id":"k1_large","figure":2,"k":1.0,"heights":[0.62],"order":1536,"nx":1152,"p":36,"amplitude_scale":0.31,"amplitude_gauge":"half_height","branch":true},
+    {"id":"k0.5","figure":3,"k":0.5,"heights":[0.192,0.3852,0.5799],"order":448,"nx":1152,"p":28,"amplitude_scale":0.16,"amplitude_gauge":"euler_half_height","branch":true}
+  ],
+  "thresholds": {"kinematic_inf":1e-8,"bernoulli_Q0_inf":1e-8,"bottom_inf":1e-8,"physical_laplace_inf":1e-7,"weak_laplace_mass_scaled_inf":1e-6,"height_abs":1e-10,"reduced_oversampled":1e-7},
+  "historical_status":"PARTIALLY_REPRODUCED; numerical resolutions/gauges are declared reconstruction choices, not recovered author settings"
+}

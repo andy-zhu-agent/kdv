@@ -1,0 +1,22 @@
+{
+  "data/calibration/axes.json": "b198a435835ca987d6fa20f490b8d51dc096654106700733c324cb69429b7140",
+  "data/calibration/frame_measurements.csv": "20a83225bc806b885bb055938639eb518a075ea00a0fcb4a004ac4ca49241bda",
+  "data/initial/left_central.csv": "11ae5f6bb492ca1e4ce83c9cd38cf2b933dae10413f5f948ff7b1a2ecef55716",
+  "data/initial/left_lower.csv": "6087a1a6d2651e542d637a39b4c08c3034c014f476b7332125c96c25987a2346",
+  "data/initial/left_upper.csv": "14734c7271afcea949909ce46ae5ca74083665cb05b30b0e0c511d8c2f2555f4",
+  "data/initial/right_central.csv": "e0cd0c7cb1817d4b72f758c2b14c3315bcd5a73c24d63904f630dd57520d4022",
+  "data/initial/right_lower.csv": "52f029eda01085372234e6267d03345706fcbd4f5b5ce4b6a0fb0586bc70263a",
+  "data/initial/right_upper.csv": "c5bc487c297a4c6e45ce2e79c39edd7c2bec5a88056f1edab9062761b5bad3ff",
+  "data/parameters.json": "c901616c82a8165201e0f4fa728dec3920e0802104ad49188149ad50d116e6ea",
+  "data/provenance.json": "f704bf9c133b7f7c065b80e7f7828b25cb80038792eff729f5444ec76087626a",
+  "data/right_uq_model.json": "6bb2a6f2e2293daa8e1806d2cc899d7bb404482d5c4934e4c368afd90f09d11a",
+  "data/signed_left_model.json": "6c37daadd9d072b3ef5c607265851315de2fce512fd2352c116662ea55bd1edb",
+  "data/trace/author_input_0.csv": "3fa9318ae31d619aef311ebc524cf2f3b922773104744207c899ebc250d9be3f",
+  "data/trace/author_inviscid_180.csv": "9b52d729fec2e837a678d5b4dfea7d8cecb7d3763d50ac107171acfc2dff36af",
+  "data/trace/author_inviscid_400.csv": "6e87a077ba33c25fb425547d4ea4c94cfc887fca7a20f0fe04c35c8588040062",
+  "data/trace/author_viscous_180.csv": "b2d59a17c724cf843c8ee1650e0eaeb97082877add14c06f7cb44408f4e7b73b",
+  "data/trace/author_viscous_400.csv": "3f8cfcfb0a5085e8bcdc37a6bd924dfb67373785136e1285c8781f3a0ed1ccc3",
+  "data/trace/experimental_0_signed_window.csv": "7265d1e39a222218b892c947f2c4086068b800f4e4dc8a6df92225371f38e084",
+  "data/trace/experimental_180.csv": "1fb12e1ab454538f90ac2ce49da213faa33d8c710e6f25b3b1b9b2456367caac",
+  "data/trace/experimental_400.csv": "0b23aae42ae3af9129b97859ca0a39b9f656fa838169a640e1c84cea3ac48885"
+}

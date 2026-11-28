@@ -1,0 +1,6 @@
+numpy==2.0.0
+scipy==1.13.1
+matplotlib==3.9.1
+Pillow==10.4.0
+# Optional for --paper; numerical solves and clean plots do not use PDFium.
+pypdfium2>=4.30,<6

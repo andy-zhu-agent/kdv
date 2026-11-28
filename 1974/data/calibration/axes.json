@@ -1,0 +1,461 @@
+{
+  "experimental_0": {
+    "station": 0,
+    "panel": "left",
+    "x0": 442.4320866066949,
+    "px_per_q": 6.118323836160737,
+    "baseline_intercept": 536.1352274386202,
+    "baseline_slope_dy_dx": 0.0017568016976458785,
+    "shear_dx_dy": 0.006320121786549187,
+    "vertical_residual_scale_K": 4256.6740728527075,
+    "origin_pixel": [
+      442.4320866066949,
+      536.9124928794638
+    ],
+    "forward_matrix_q_eta_to_pixel": [
+      [
+        6.118323836160737,
+        -26.902997255452984
+      ],
+      [
+        0.010748681702114427,
+        -4256.721336083958
+      ]
+    ],
+    "inverse_matrix_pixel_to_q_eta": [
+      [
+        0.16344527195727446,
+        -0.001032994024205627
+      ],
+      [
+        4.1271698691944196e-07,
+        -0.00023492519814415276
+      ]
+    ],
+    "baseline_fit_RMS_px": 0.30941663138775616,
+    "horizontal_fit_RMS_px": 0.9040545257786835,
+    "horizontal_fit_max_px": 1.4860982503183777,
+    "horizontal_fit_covariance": [
+      [
+        0.5706475710137057,
+        -0.0165671875455592
+      ],
+      [
+        -0.016567187545559196,
+        0.000920399308086622
+      ]
+    ],
+    "vertical_tick_residual_RMS_px": 0.4659205068562715,
+    "sigma_vertical_scale": 4.4025349709530675,
+    "coordinate_units": "q=t*sqrt(g/d)-(x-b)/d, eta/d; reference image 1396x1800 pixels",
+    "fitted_to": "axis ticks, zero lines, frame edges only; no downstream fitting"
+  },
+  "author_input_0": {
+    "station": 0,
+    "panel": "right",
+    "x0": 877.2092858049481,
+    "px_per_q": 6.149357908226986,
+    "baseline_intercept": 536.1950439286369,
+    "baseline_slope_dy_dx": 0.0009976491157090183,
+    "shear_dx_dy": 0.007346792733524633,
+    "vertical_residual_scale_K": 4241.810092665952,
+    "origin_pixel": [
+      877.2092858049481,
+      537.070190996912
+    ],
+    "forward_matrix_q_eta_to_pixel": [
+      [
+        6.149357908226986,
+        -31.16392798246279
+      ],
+      [
+        0.006134901479320911,
+        -4241.841183331146
+      ]
+    ],
+    "inverse_matrix_pixel_to_q_eta": [
+      [
+        0.16261979616394184,
+        -0.001194733936784505
+      ],
+      [
+        2.3519419632527725e-07,
+        -0.0002357484135673566
+      ]
+    ],
+    "baseline_fit_RMS_px": 0.2481547495070025,
+    "horizontal_fit_RMS_px": 0.3467614988525013,
+    "horizontal_fit_max_px": 0.659180782286171,
+    "horizontal_fit_covariance": [
+      [
+        0.08395382093872593,
+        -0.002437368994995269
+      ],
+      [
+        -0.0024373689949952686,
+        0.00013540938861084824
+      ]
+    ],
+    "vertical_tick_residual_RMS_px": 0.8011952479278832,
+    "sigma_vertical_scale": 7.570583491513989,
+    "coordinate_units": "q=t*sqrt(g/d)-(x-b)/d, eta/d; reference image 1396x1800 pixels",
+    "fitted_to": "axis ticks, zero lines, frame edges only; no downstream fitting"
+  },
+  "experimental_180": {
+    "station": 180,
+    "panel": "left",
+    "x0": 444.9239409005393,
+    "px_per_q": 6.095426861547973,
+    "baseline_intercept": 874.2808941337759,
+    "baseline_slope_dy_dx": 0.0030271323061255096,
+    "shear_dx_dy": 0.0063733307273128575,
+    "vertical_residual_scale_K": 4251.394965383874,
+    "origin_pixel": [
+      444.9239409005393,
+      875.6277377690445
+    ],
+    "forward_matrix_q_eta_to_pixel": [
+      [
+        6.095426861547973,
+        -27.096068928988178
+      ],
+      [
+        0.018451663572217093,
+        -4251.476988769497
+      ]
+    ],
+    "inverse_matrix_pixel_to_q_eta": [
+      [
+        0.16406058443519814,
+        -0.0010456123639217539
+      ],
+      [
+        7.120327165020716e-07,
+        -0.00023521691307025068
+      ]
+    ],
+    "baseline_fit_RMS_px": 0.31029863547024683,
+    "horizontal_fit_RMS_px": 0.7524575413771547,
+    "horizontal_fit_max_px": 1.2743778747766328,
+    "horizontal_fit_covariance": [
+      [
+        0.2507423271262275,
+        -0.007279615948825963
+      ],
+      [
+        -0.007279615948825961,
+        0.00048530772992173073
+      ]
+    ],
+    "vertical_tick_residual_RMS_px": 0.6089022643819705,
+    "sigma_vertical_scale": 5.753585586781416,
+    "coordinate_units": "q=t*sqrt(g/d)-(x-b)/d, eta/d; reference image 1396x1800 pixels",
+    "fitted_to": "axis ticks, zero lines, frame edges only; no downstream fitting"
+  },
+  "author_viscous_180": {
+    "station": 180,
+    "panel": "right",
+    "x0": 879.5315721219644,
+    "px_per_q": 6.14253613031225,
+    "baseline_intercept": 875.828573956678,
+    "baseline_slope_dy_dx": 0.0006107920485070211,
+    "shear_dx_dy": 0.005131807467709627,
+    "vertical_residual_scale_K": 4253.828424533632,
+    "origin_pixel": [
+      879.5315721219644,
+      876.365784847341
+    ],
+    "forward_matrix_q_eta_to_pixel": [
+      [
+        6.14253613031225,
+        -21.82989690047289
+      ],
+      [
+        0.0037518122260618092,
+        -4253.8417580610785
+      ]
+    ],
+    "inverse_matrix_pixel_to_q_eta": [
+      [
+        0.16279971550223285,
+        -0.0008354567957553613
+      ],
+      [
+        1.4358643263191446e-07,
+        -0.00023508235410543972
+      ]
+    ],
+    "baseline_fit_RMS_px": 0.24672597479736452,
+    "horizontal_fit_RMS_px": 0.5698390537927908,
+    "horizontal_fit_max_px": 0.9378559069649555,
+    "horizontal_fit_covariance": [
+      [
+        0.14380304234359081,
+        -0.0041749270357816694
+      ],
+      [
+        -0.004174927035781669,
+        0.0002783284690521113
+      ]
+    ],
+    "vertical_tick_residual_RMS_px": 0.6158531841925132,
+    "sigma_vertical_scale": 5.819265605359446,
+    "coordinate_units": "q=t*sqrt(g/d)-(x-b)/d, eta/d; reference image 1396x1800 pixels",
+    "fitted_to": "axis ticks, zero lines, frame edges only; no downstream fitting"
+  },
+  "experimental_400": {
+    "station": 400,
+    "panel": "left",
+    "x0": 446.58253597112196,
+    "px_per_q": 6.103983462629505,
+    "baseline_intercept": 1213.4142471856678,
+    "baseline_slope_dy_dx": 0.0018333585965286429,
+    "shear_dx_dy": 0.005183295321945974,
+    "vertical_residual_scale_K": 4239.388692516944,
+    "origin_pixel": [
+      446.58253597112196,
+      1214.23299311705
+    ],
+    "forward_matrix_q_eta_to_pixel": [
+      [
+        6.103983462629505,
+        -21.97421239523709
+      ],
+      [
+        0.011190790554280475,
+        -4239.428979128141
+      ]
+    ],
+    "inverse_matrix_pixel_to_q_eta": [
+      [
+        0.16382899938240536,
+        -0.0008491740860979116
+      ],
+      [
+        4.3245824563450675e-07,
+        -0.00023588306534975815
+      ]
+    ],
+    "baseline_fit_RMS_px": 0.2819522741642214,
+    "horizontal_fit_RMS_px": 0.7864622707738718,
+    "horizontal_fit_max_px": 1.4598030806408815,
+    "horizontal_fit_covariance": [
+      [
+        0.27391728576963764,
+        -0.007952437328795933
+      ],
+      [
+        -0.007952437328795931,
+        0.0005301624885863954
+      ]
+    ],
+    "vertical_tick_residual_RMS_px": 0.698178817815415,
+    "sigma_vertical_scale": 6.597169723545216,
+    "coordinate_units": "q=t*sqrt(g/d)-(x-b)/d, eta/d; reference image 1396x1800 pixels",
+    "fitted_to": "axis ticks, zero lines, frame edges only; no downstream fitting"
+  },
+  "author_viscous_400": {
+    "station": 400,
+    "panel": "right",
+    "x0": 880.9395680182457,
+    "px_per_q": 6.150251411680538,
+    "baseline_intercept": 1214.0312694561771,
+    "baseline_slope_dy_dx": 0.0001897265472433401,
+    "shear_dx_dy": 0.005277621260595042,
+    "vertical_residual_scale_K": 4236.127730417216,
+    "origin_pixel": [
+      880.9395680182457,
+      1214.1984070787473
+    ],
+    "forward_matrix_q_eta_to_pixel": [
+      [
+        6.150251411680538,
+        -22.35670015851863
+      ],
+      [
+        0.0011668659650166267,
+        -4236.131972076745
+      ]
+    ],
+    "inverse_matrix_pixel_to_q_eta": [
+      [
+        0.1625951419492646,
+        -0.0008581155780209076
+      ],
+      [
+        4.478773052120738e-08,
+        -0.00023606464763079984
+      ]
+    ],
+    "baseline_fit_RMS_px": 0.22778532407395682,
+    "horizontal_fit_RMS_px": 0.611590213209834,
+    "horizontal_fit_max_px": 1.0121173049435583,
+    "horizontal_fit_covariance": [
+      [
+        0.16564743222450795,
+        -0.004809119000066361
+      ],
+      [
+        -0.00480911900006636,
+        0.00032060793333775733
+      ]
+    ],
+    "vertical_tick_residual_RMS_px": 0.829076164012209,
+    "sigma_vertical_scale": 7.8340333853846555,
+    "coordinate_units": "q=t*sqrt(g/d)-(x-b)/d, eta/d; reference image 1396x1800 pixels",
+    "fitted_to": "axis ticks, zero lines, frame edges only; no downstream fitting"
+  },
+  "author_inviscid_180": {
+    "station": 180,
+    "panel": "right",
+    "x0": 879.5315721219644,
+    "px_per_q": 6.14253613031225,
+    "baseline_intercept": 875.828573956678,
+    "baseline_slope_dy_dx": 0.0006107920485070211,
+    "shear_dx_dy": 0.005131807467709627,
+    "vertical_residual_scale_K": 4253.828424533632,
+    "origin_pixel": [
+      879.5315721219644,
+      876.365784847341
+    ],
+    "forward_matrix_q_eta_to_pixel": [
+      [
+        6.14253613031225,
+        -21.82989690047289
+      ],
+      [
+        0.0037518122260618092,
+        -4253.8417580610785
+      ]
+    ],
+    "inverse_matrix_pixel_to_q_eta": [
+      [
+        0.16279971550223285,
+        -0.0008354567957553613
+      ],
+      [
+        1.4358643263191446e-07,
+        -0.00023508235410543972
+      ]
+    ],
+    "baseline_fit_RMS_px": 0.24672597479736452,
+    "horizontal_fit_RMS_px": 0.5698390537927908,
+    "horizontal_fit_max_px": 0.9378559069649555,
+    "horizontal_fit_covariance": [
+      [
+        0.14380304234359081,
+        -0.0041749270357816694
+      ],
+      [
+        -0.004174927035781669,
+        0.0002783284690521113
+      ]
+    ],
+    "vertical_tick_residual_RMS_px": 0.6158531841925132,
+    "sigma_vertical_scale": 5.819265605359446,
+    "coordinate_units": "q=t*sqrt(g/d)-(x-b)/d, eta/d; reference image 1396x1800 pixels",
+    "fitted_to": "axis ticks, zero lines, frame edges only; no downstream fitting"
+  },
+  "author_inviscid_400": {
+    "station": 400,
+    "panel": "right",
+    "x0": 880.9395680182457,
+    "px_per_q": 6.150251411680538,
+    "baseline_intercept": 1214.0312694561771,
+    "baseline_slope_dy_dx": 0.0001897265472433401,
+    "shear_dx_dy": 0.005277621260595042,
+    "vertical_residual_scale_K": 4236.127730417216,
+    "origin_pixel": [
+      880.9395680182457,
+      1214.1984070787473
+    ],
+    "forward_matrix_q_eta_to_pixel": [
+      [
+        6.150251411680538,
+        -22.35670015851863
+      ],
+      [
+        0.0011668659650166267,
+        -4236.131972076745
+      ]
+    ],
+    "inverse_matrix_pixel_to_q_eta": [
+      [
+        0.1625951419492646,
+        -0.0008581155780209076
+      ],
+      [
+        4.478773052120738e-08,
+        -0.00023606464763079984
+      ]
+    ],
+    "baseline_fit_RMS_px": 0.22778532407395682,
+    "horizontal_fit_RMS_px": 0.611590213209834,
+    "horizontal_fit_max_px": 1.0121173049435583,
+    "horizontal_fit_covariance": [
+      [
+        0.16564743222450795,
+        -0.004809119000066361
+      ],
+      [
+        -0.00480911900006636,
+        0.00032060793333775733
+      ]
+    ],
+    "vertical_tick_residual_RMS_px": 0.829076164012209,
+    "sigma_vertical_scale": 7.8340333853846555,
+    "coordinate_units": "q=t*sqrt(g/d)-(x-b)/d, eta/d; reference image 1396x1800 pixels",
+    "fitted_to": "axis ticks, zero lines, frame edges only; no downstream fitting"
+  },
+  "experimental_0_signed_window": {
+    "station": 0,
+    "panel": "left",
+    "x0": 442.4320866066949,
+    "px_per_q": 6.118323836160737,
+    "baseline_intercept": 536.1352274386202,
+    "baseline_slope_dy_dx": 0.0017568016976458785,
+    "shear_dx_dy": 0.006320121786549187,
+    "vertical_residual_scale_K": 4256.6740728527075,
+    "origin_pixel": [
+      442.4320866066949,
+      536.9124928794638
+    ],
+    "forward_matrix_q_eta_to_pixel": [
+      [
+        6.118323836160737,
+        -26.902997255452984
+      ],
+      [
+        0.010748681702114427,
+        -4256.721336083958
+      ]
+    ],
+    "inverse_matrix_pixel_to_q_eta": [
+      [
+        0.16344527195727446,
+        -0.001032994024205627
+      ],
+      [
+        4.1271698691944196e-07,
+        -0.00023492519814415276
+      ]
+    ],
+    "baseline_fit_RMS_px": 0.30941663138775616,
+    "horizontal_fit_RMS_px": 0.9040545257786835,
+    "horizontal_fit_max_px": 1.4860982503183777,
+    "horizontal_fit_covariance": [
+      [
+        0.5706475710137057,
+        -0.0165671875455592
+      ],
+      [
+        -0.016567187545559196,
+        0.000920399308086622
+      ]
+    ],
+    "vertical_tick_residual_RMS_px": 0.4659205068562715,
+    "sigma_vertical_scale": 4.4025349709530675,
+    "coordinate_units": "q=t*sqrt(g/d)-(x-b)/d, eta/d; reference image 1396x1800 pixels",
+    "fitted_to": "axis ticks, zero lines, frame edges only; no downstream fitting"
+  }
+}

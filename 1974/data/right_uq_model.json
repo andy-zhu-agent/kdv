@@ -1,0 +1,29 @@
+{
+  "scope": "right-column frozen input only; left-column definition is in signed_left_model.json",
+  "uncertainty_label": "95% pointwise conditional digitization percentile interval; not an experimental confidence interval",
+  "uncertainty_assumptions": [
+    "One shared Uniform[-1,1] displacement across local observed ink halfwidths, including half-pixel extent",
+    "Gaussian horizontal axis regression coefficients with residual-based covariance",
+    "Gaussian zero-line displacement with SD equal to measured baseline RMS",
+    "Gaussian ordinate-scale error using vertical-tick residuals",
+    "Shear fixed at measured value; no unknown printing distortion, instrument error, or historical-method uncertainty included",
+    "Each positive-pulse endpoint conditioned to zero; negative tail excluded as described in paper",
+    "Pointwise 2.5/97.5 percentiles from 6000 draws; nominal included; NOT a simultaneous 95% band",
+    "Evolving the two endpoint curves gives two sensitivity experiments, NOT a downstream 95% band or guaranteed solution bounds"
+  ],
+  "summary": {
+    "side": "right",
+    "n_source_columns": 407,
+    "positive_pulse_knots": 385,
+    "q_support": [
+      -0.14560048931225159,
+      35.19136169419671
+    ],
+    "central_max": 0.0458009216907595,
+    "max_interval_width": 0.00512085440568626,
+    "plateau_interval_width": 0.0009282514452934251,
+    "draws": 6000,
+    "grid_points": 7001,
+    "seed": 19801127
+  }
+}
